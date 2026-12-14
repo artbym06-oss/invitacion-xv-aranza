@@ -200,36 +200,52 @@
     </main>
 
     <!-- BOTÓN DE MÚSICA -->
-    <button class="boton-musica"
-            id="botonMusica"
-            aria-label="Reproducir música">
-        ♫
-    </button>
+<button class="boton-musica"
+        id="botonMusica"
+        aria-label="Reproducir música">
+    ♫
+</button>
 
-    <!-- REPRODUCTOR DE AUDIO -->
+<!-- REPRODUCTOR DE AUDIO -->
 <audio id="musica" loop preload="auto">
     <source src="IMG/cancion.mp3" type="audio/mpeg">
 </audio>
+
 <script>
-    const botonMusica = document.getElementById("botonMusica");
-    const musica = document.getElementById("musica");
 
-    botonMusica.addEventListener("click", () => {
+// =================================
+// REPRODUCTOR DE MÚSICA
+// =================================
 
-        if (musica.paused) {
-            musica.play();
-            botonMusica.innerHTML = "||";
+const botonMusica = document.getElementById("botonMusica");
+const musica = document.getElementById("musica");
+
+botonMusica.addEventListener("click", async () => {
+    if (musica.paused) {
+        try {
+            await musica.play();
+            botonMusica.innerHTML = "Ⅱ";
             botonMusica.setAttribute("aria-label", "Pausar música");
-        } else {
-            musica.pause();
-            botonMusica.innerHTML = "♫";
-            botonMusica.setAttribute("aria-label", "Reproducir música");
+        } catch (error) {
+            console.error("Error al reproducir música:", error);
         }
-        // CONTADOR REGRESIVO
-const fechaEvento = new Date("January 9, 2027 16:00:00").getTime();
+    } else {
+        musica.pause();
+        botonMusica.innerHTML = "♫";
+        botonMusica.setAttribute("aria-label", "Reproducir música");
+    }
+});
+
+
+// =================================
+// CONTADOR REGRESIVO
+// =================================
+
+const fechaEvento = new Date("2027-01-09T16:00:00-06:00").getTime();
 
 function actualizarContador() {
-    const ahora = new Date().getTime();
+
+    const ahora = Date.now();
     const diferencia = fechaEvento - ahora;
 
     if (diferencia <= 0) {
@@ -240,10 +256,10 @@ function actualizarContador() {
         return;
     }
 
-    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
-    const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
-    const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
-    const segundos = Math.floor((diferencia / 1000) % 60);
+    const dias = Math.floor(diferencia / 86400000);
+    const horas = Math.floor((diferencia % 86400000) / 3600000);
+    const minutos = Math.floor((diferencia % 3600000) / 60000);
+    const segundos = Math.floor((diferencia % 60000) / 1000);
 
     document.getElementById("dias").textContent = String(dias).padStart(2, "0");
     document.getElementById("horas").textContent = String(horas).padStart(2, "0");
@@ -253,9 +269,8 @@ function actualizarContador() {
 
 actualizarContador();
 setInterval(actualizarContador, 1000);
-    });
-</script>
-</body>
-</html>
 
+</script>
+
+</body>
 </html>
