@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -6,157 +7,211 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mis XV Años ARANZA</title>
 
-    <!-- =========================================
-         GOOGLE FONTS
-         Ephesis + Montserrat
-    ========================================== -->
+    <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Ephesis&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- HOJA DE ESTILOS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
-<!-- ==================================================
-     CONTENEDOR GENERAL DE LA INVITACIÓN
-================================================== -->
-<main class="invitacion">
-    <!-- ==================================================
-         SECCIÓN 1 — PORTADA
-    =================================================== -->
-    <section class="portada">
-        <div class="portada-contenido">
-                <p class="subtitulo"> MIS XV AÑOS </p>
+
+    <!-- CONTENEDOR GENERAL -->
+    <main class="invitacion">
+
+        <!-- SECCIÓN 1: PORTADA -->
+        <section class="portada">
+            <div class="portada-contenido">
+
+                <p class="subtitulo">MIS XV AÑOS</p>
+
                 <img src="IMG/Nombre.gif" class="nombre-aranza" alt="Aranza">
-                <p class="fecha"> 09 · Enero · 2027 </p>
+
+                <p class="fecha">09 · Enero · 2027</p>
+
                 <div class="foto-wrapper">
                     <img src="IMG/Foto.png" class="foto-quinceanera" alt="Aranza">
                 </div>
+
                 <div class="texto1">
                     <img src="IMG/Caja_texto.png" class="caja-de-texto" alt="texto">
                 </div>
-                 <h2 class="titulo-faltan">¡Faltan!</h2>
-        </div>
-    </section>
 
-    <!-- ==================================================
-         SECCIÓN 2 — MENSAJE + CUENTA REGRESIVA
-    =================================================== -->
+                <h2 class="titulo-faltan">¡Faltan!</h2>
 
-    <section class="mensaje-seccion">
-  
-        <div class="contador">
+            </div>
+        </section>
 
-            <div class="contador-item">
-                <span id="dias"> 00 </span>
-                <small> Días </small>
+        <!-- SECCIÓN 2: MENSAJE Y CUENTA REGRESIVA -->
+        <section class="mensaje-seccion">
+
+            <!-- CONTADOR -->
+            <div class="contador">
+
+                <div class="contador-item">
+                    <span id="dias">00</span>
+                    <small>Días</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="horas">00</span>
+                    <small>Horas</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="minutos">00</span>
+                    <small>Minutos</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="segundos">00</span>
+                    <small>Segundos</small>
+                </div>
+
             </div>
 
-            <div class="contador-item">
+            <!-- PADRES Y PADRINOS -->
+            <div class="familia">
 
-                <span id="horas"> 00 </span>
-                <small> Horas </small>
+                <h3 class="titulo-seccion">CON LA BENDICIÓN<br>DE MIS PADRES</h3>
+
+                <p class="nombres">
+                    Lizzette Flores Sánchez<br>
+                    &<br>
+                    Jesús Edgar Martínez López
+                </p>
+
+                <h3 class="titulo-seccion padrinos-titulo">Y DE MIS PADRINOS</h3>
+
+                <p class="nombres">
+                    Julio César Vázquez Flores<br>
+                    &<br>
+                    Ivonne Rodríguez Herrera
+                </p>
+
             </div>
 
-            <div class="contador-item">
-                <span id="minutos"> 00 </span>
-                <small> Minutos </small>
+        </section>
+
+        <!-- SECCIÓN 3: EVENTOS -->
+        <section>
+            <div class="eventos-contenedor">
+
+                <!-- MARCO DECORATIVO -->
+                <img src="IMG/Marco.png" class="marco-eventos" alt="">
+
+                <!-- CEREMONIA RELIGIOSA -->
+                <div class="evento ceremonia">
+
+                    <img src="IMG/Iglesia.gif" class="icono-evento" alt="Ceremonia religiosa">
+
+                    <h2>Ceremonia Religiosa</h2>
+
+                    <p class="nombre-lugar">IGLESIA DE SAN FRANCISCO</p>
+
+                    <p class="direccion">
+                        Circunvalación Tláloc, Col. Ricardo Treviños,<br>
+                        74250 Atlixco, Pue.
+                    </p>
+
+                    <p class="hora">— 04:00 P.M. —</p>
+
+                    <a href="https://maps.app.goo.gl/rWtM5c5q7LLEps9W8"
+                       class="boton-ubicacion"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        VER UBICACIÓN
+                    </a>
+
+                </div>
+
+                <!-- RECEPCIÓN -->
+                <div class="evento recepcion">
+
+                    <img src="IMG/Recepcion.gif" class="icono-evento" alt="Recepción">
+
+                    <h2>Recepción</h2>
+
+                    <p class="nombre-lugar">SALÓN SOCIAL LA MARTINA</p>
+
+                    <p class="direccion">
+                        A San Diego 21, San Diego Acapulco,<br>
+                        74365 Atlixco, Pue.
+                    </p>
+
+                    <p class="hora">— 06:00 P.M. —</p>
+
+                    <a href="https://maps.app.goo.gl/1LvFTUUPuJKVAmXGA"
+                       class="boton-ubicacion"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        VER UBICACIÓN
+                    </a>
+
+                </div>
+
             </div>
+        </section>
 
-            <div class="contador-item">
-                <span id="segundos"> 00 </span>
-                <small> Segundos </small>
+        <!-- SECCIÓN 4: REGALOS -->
+        <section>
+            <div class="regalos">
+
+                <img src="IMG/Regalos.gif" class="icono-regalos" alt="">
+
+                <p>
+                    Tu presencia es mi mejor regalo.<br>
+                    Si gustas tener un detalle,<br>
+                    una lluvia de sobres será bienvenida.
+                </p>
+
             </div>
+        </section>
 
-        </div>
+        <!-- SECCIÓN 5: CONFIRMACIÓN -->
+        <section class="confirmacion">
+            <div class="confirmacion-contenido">
 
-        <!-- ==========================================
-             PADRES
-        =========================================== -->
+                <h2>¡Te espero!</h2>
 
-        <div class="familia">
-            <h3 class="titulo-seccion">CON LA BENDICIÓN<br>DE MIS PADRES</h3>
-            <p class="nombres">Lizzette Flores Sánchez<br>&<br>Jesús Edgar Martínez López</p>
-            <h3 class="titulo-seccion padrinos-titulo">Y DE MIS PADRINOS</h3>
-            <p class="nombres">Julio César Vázquez Flores<br>&<br>Ivonne Rodríguez Herrera</p>
-        </div>
+                <img src="IMG/Asistencia.gif" class="icono-confirmacion" alt="">
 
-    </section>
+                <p>
+                    Es importante que confirmes tu asistencia.<br>
+                    ¡Muchas gracias!
+                </p>
 
-    <!-- ==================================================
-         SECCIÓN 3 — EVENTOS
-    =================================================== -->
-    <section>
+                <a href="https://wa.link/go9ln1"
+                   class="boton-whatsapp"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-        <div class="eventos-contenedor">
-            <!-- Marco decorativo general -->
-            <img src="IMG/Marco.png" class="marco-eventos" alt="">
+                    <img src="IMG/icono-whats.png" class="boton" alt="">
 
-            <!-- ======================================
-                 CEREMONIA RELIGIOSA
-            ======================================= -->
+                    CONFIRMAR AQUÍ
 
-            <div class="evento ceremonia">
-                <img src="IMG/Iglesia.gif" class="icono-evento" alt="Ceremonia religiosa">
-                <h2>Ceremonia Religiosa</h2>
-                <p class="nombre-lugar">IGLESIA DE SAN FRANCISCO</p>
-                <p class="direccion">Circunvalación Tláloc, Col. Ricardo Treviños,<br>74250 Atlixco, Pue.</p>
-                <p class="hora">— 04:00 P.M. —</p>
-                <a href="https://maps.app.goo.gl/rWtM5c5q7LLEps9W8" class="boton-ubicacion" target="_blank">VER UBICACIÓN</a>
+                </a>
+
             </div>
+        </section>
 
-            <!-- ======================================
-                 RECEPCIÓN
-            ======================================= -->
+    </main>
 
-            <div class="evento recepcion">
-                <img src="IMG/Recepcion.gif" class="icono-evento" alt="Recepción">
-                <h2>Recepción</h2>
-                <p class="nombre-lugar">SALÓN SOCIAL LA MARTINA</p>
-                <p class="direccion">A San Diego 21, San Diego Acapulco,<br>74365 Atlixco, Pue.</p>
-                <p class="hora">— 06:00 P.M. —</p>
-                <a href="https://maps.app.goo.gl/1LvFTUUPuJKVAmXGA" class="boton-ubicacion" target="_blank">VER UBICACIÓN</a>
-            </div>
+    <!-- BOTÓN DE MÚSICA -->
+    <button class="boton-musica"
+            id="botonMusica"
+            aria-label="Reproducir música">
+        ♫
+    </button>
 
-        </div>
-
-    </section>
-
-    <section>
-        <div class="regalos">
-            <img src="IMG/Regalos.gif" class="icono-regalos" alt="">
-            <p>Tu presencia es mi mejor regalo.<br>Si gustas tener un detalle,<br>una lluvia de sobres será bienvenida.</p>
-        </div>
-    </section>
-
-    <!-- ==================================================
-         SECCIÓN 4 — CONFIRMACIÓN
-    =================================================== -->
-
-    <section class="confirmacion">
-        <div class="confirmacion-contenido">
-            <h2>¡Te espero!</h2>
-            <img src="IMG/Asistencia.gif" class="icono-confirmacion" alt="">
-            <p>Es importante que confirmes tu asistencia.<br>¡Muchas gracias!</p>
-            <a href="https://wa.link/go9ln1" class="boton-whatsapp" target="_blank">
-                <img src="IMG/icono-whats.png" class="boton">CONFIRMAR AQUÍ</a>
-        </div>
-    </section>
-
-</main>
-
-<!-- ==================================================
-     BOTÓN DE MÚSICA
-================================================== -->
-
-<button class="boton-musica" id="botonMusica" aria-label="Reproducir música">♫</button>
-
-<!-- AUDIO -->
-<audio id="musica" loop>
-    <source src="recursos/musica.mp3" type="audio/mpeg">
-</audio>
+    <!-- REPRODUCTOR DE AUDIO -->
+    <audio id="musica" loop>
+        <source src="recursos/musica.mp3" type="audio/mpeg">
+    </audio>
 
 </body>
+</html>
 
 </html>
