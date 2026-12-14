@@ -1,0 +1,510 @@
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #dfe5ea;
+    color: #071d45;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   CONTENEDOR DE LA INVITACIÓN
+===================================================== */
+
+.invitacion {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    background-image: url("IMG/Fondo.jpg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% 100%;
+}
+
+/* =====================================================
+   PORTADA
+===================================================== */
+
+.portada {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding: 150px 25px 0px;
+    text-align: center;
+}
+
+.portada-contenido {
+    position: relative;
+    z-index: 2;
+}
+
+.subtitulo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #071d45;
+    margin-bottom: 0px;
+}
+
+/* =====================================================
+   NOMBRE
+===================================================== */
+
+.nombre-aranza {
+    display: block;
+    width: 90%;
+    max-width: 360px;
+    height: auto;
+    margin: 15px auto 10px;
+}
+
+/* =====================================================
+   FECHA
+===================================================== */
+
+.fecha {
+    font-family: 'Lucida Bright Regular', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #071d45;
+    margin-bottom: 20px;
+}
+
+/* =====================================================
+   FOTO
+===================================================== */
+
+.foto-wrapper {
+    width: 82%;
+    max-width: 350px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.foto-quinceanera {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.caja-de-texto {
+    display: flex;justify-content: center;
+    width: 95%;
+    height: auto;
+    margin: 25px auto 0;
+}
+
+/* =====================================================
+   SECCIÓN MENSAJE
+===================================================== */
+
+.mensaje-seccion {
+    min-height: 60vh;
+    position: relative;
+    overflow: hidden;
+    padding: 0px 30px 0px;
+    text-align: center;
+}
+
+/* =====================================================
+   "¡FALTAN!"
+===================================================== */
+
+.titulo-faltan {
+    font-family: 'Ephesis', cursive;
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 1;
+    color: #071d45;
+    margin: 45px 0 45px;
+}
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.contador {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    display: flex;
+    align-items: stretch;
+    border: 1px solid #d29d20;
+    background: rgba(255,255,255,.45);
+    padding: 12px 4px;
+}
+
+.contador-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid rgba(7,29,69,.25);
+}
+
+.contador-item:last-child {
+    border-right: none;
+}
+
+.contador-item span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1;
+    color: #7195bb;
+}
+
+.contador-item small {
+    margin-top: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 400;
+    color: #7195bb;
+}
+
+/* =====================================================
+   FAMILIA
+===================================================== */
+
+.familia {
+    margin-top: 55px;
+    text-align: center;
+}
+
+.titulo-seccion {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    color: #071d45;
+    margin-bottom: 42px;
+}
+
+.nombres {
+    font-family: 'Ephesis', cursive;
+    font-size: 22px;
+    line-height: 1.3;
+    color: #071d45;
+}
+
+.padrinos-titulo {
+    font-size: 16px;
+    margin-top: 42px;
+    margin-bottom: 42px;
+}
+
+/* =====================================================
+   EVENTOS
+===================================================== */
+
+.eventos {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding: 70px 30px 70px;
+    text-align: center;
+}
+
+/* =====================================================
+   CONTENEDOR
+===================================================== */
+
+.eventos-contenedor {
+    position: relative;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 45px 20px;
+}
+
+.marco-eventos {
+     position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 100%;
+    object-fit: fill;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* =====================================================
+   EVENTO
+===================================================== */
+
+.evento {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+/* =====================================================
+   ICONOS
+===================================================== */
+
+.icono-evento {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+/* =====================================================
+   TITULO EVENTO
+===================================================== */
+
+.evento h2 {
+    font-family: 'Ephesis', cursive;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1;
+    color: #071d45;
+    margin-bottom: 20px;
+}
+
+/* =====================================================
+   NOMBRE DEL LUGAR
+===================================================== */
+
+.nombre-lugar {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #315f91;
+    margin-bottom: 7px;
+}
+
+/* =====================================================
+   DIRECCIÓN
+===================================================== */
+
+.direccion {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #315f91;
+    margin-bottom: 10px;
+}
+
+/* =====================================================
+   HORA
+===================================================== */
+
+.hora {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #071d45;
+    margin-bottom: 18px;
+}
+
+/* =====================================================
+   BOTÓN UBICACIÓN
+===================================================== */
+
+.boton-ubicacion {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #d29d20;
+    background: rgba(255,255,255,.75);
+    color: #071d45;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* =====================================================
+   SEPARACIÓN ENTRE IGLESIA Y RECEPCIÓN
+===================================================== */
+
+.recepcion {
+    margin-top: 20px;
+}
+
+.regalos {
+    margin-top: 4vh;
+    position: relative;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0px 30px;
+}
+
+.icono-regalos {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+.regalos p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: #071d45;
+    margin-bottom: 18px;
+}
+
+/* =====================================================
+   CONFIRMACIÓN
+===================================================== */
+
+.confirmacion {
+    min-height: 40vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0px 30px;
+}
+
+.confirmacion-contenido {
+    position: relative;
+    z-index: 2;
+}
+
+/* =====================================================
+   TÍTULO "¡TE ESPERO!"
+===================================================== */
+
+.confirmacion h2 {
+    font-family: 'Ephesis', cursive;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1;
+    color: #071d45;
+    margin-bottom: 10px;
+}
+
+/* =====================================================
+   ICONO
+===================================================== */
+
+.icono-confirmacion {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* =====================================================
+   TEXTO
+===================================================== */
+
+.confirmacion p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: #071d45;
+    margin-bottom: 25px;
+}
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
+.boton-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 25px;
+    border: 1px solid #d29d20;
+    background: rgba(255,255,255,.85);
+    color: #071d45;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 50px;
+}
+
+.boton-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 0px;
+    border: 1px solid #d29d20;
+    background: rgba(255,255,255,.85);
+    color: #071d45;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.boton-whatsapp img {
+   width: 8%;
+   height: auto;
+}
+/* =====================================================
+   BOTÓN DE MÚSICA
+===================================================== */
+
+.boton-musica {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 5000;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid #d29d20;
+    background:rgba(255,255,255,.95);
+    color: #071d45;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+/* =====================================================
+   TABLET / DESKTOP
+===================================================== */
+
+@media (min-width: 481px) {
+
+    body {
+        padding: 20px 0;
+    }
+
+    .invitacion {
+        box-shadow: 0 0 30px rgba(0,0,0,.15);
+    }
+
+}
