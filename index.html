@@ -207,10 +207,27 @@
     </button>
 
     <!-- REPRODUCTOR DE AUDIO -->
-    <audio id="musica" loop>
-        <source src="recursos/musica.mp3" type="audio/mpeg">
-    </audio>
+<audio id="musica" loop preload="auto">
+    <source src="IMG/cancion.mp3" type="audio/mpeg">
+</audio>
+<script>
+    const botonMusica = document.getElementById("botonMusica");
+    const musica = document.getElementById("musica");
 
+    botonMusica.addEventListener("click", () => {
+
+        if (musica.paused) {
+            musica.play();
+            botonMusica.innerHTML = "Ⅱ";
+            botonMusica.setAttribute("aria-label", "Pausar música");
+        } else {
+            musica.pause();
+            botonMusica.innerHTML = "♫";
+            botonMusica.setAttribute("aria-label", "Reproducir música");
+        }
+
+    });
+</script>
 </body>
 </html>
 
