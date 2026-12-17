@@ -266,22 +266,25 @@
 
     abrirInvitacion.addEventListener("click", () => {
 
-        // Iniciar música al presionar el botón
-        musica.play().then(() => {
+    // DETENER ZOOM DEL SOBRE
+    document.querySelector(".imagen-sobre").style.animation = "none";
 
-            botonMusica.innerHTML = "Ⅱ";
-            botonMusica.setAttribute("aria-label", "Pausar música");
+    // Iniciar música al presionar el botón
+    musica.play().then(() => {
 
-        }).catch((error) => {
+        botonMusica.innerHTML = "Ⅱ";
+        botonMusica.setAttribute("aria-label", "Pausar música");
 
-            console.error("No se pudo iniciar la música:", error);
+    }).catch((error) => {
 
-        });
-
-        // Desvanecer pantalla de bienvenida
-        bienvenida.classList.add("salir");
+        console.error("No se pudo iniciar la música:", error);
 
     });
+
+    // Desvanecer pantalla de bienvenida
+    bienvenida.classList.add("salir");
+
+});
 
 
     // BOTÓN PARA PAUSAR Y REANUDAR MÚSICA
