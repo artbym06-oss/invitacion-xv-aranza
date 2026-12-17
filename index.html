@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -17,7 +18,37 @@
 
 <body>
 
-    <!-- CONTENEDOR GENERAL -->
+    <!-- =================================
+         PANTALLA DE BIENVENIDA
+    ================================== -->
+
+    <div class="bienvenida" id="bienvenida">
+
+        <div class="bienvenida-contenido">
+
+            <img
+                src="IMG/Sobre.jpg"
+                class="imagen-sobre"
+                alt="Sobre de invitación de XV años de Aranza"
+            >
+
+            <button
+                class="boton-abrir"
+                id="abrirInvitacion"
+                type="button"
+            >
+                ABRIR INVITACIÓN
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         CONTENEDOR GENERAL
+    ================================== -->
+
     <main class="invitacion">
 
         <!-- SECCIÓN 1: PORTADA -->
@@ -42,6 +73,7 @@
 
             </div>
         </section>
+
 
         <!-- SECCIÓN 2: MENSAJE Y CUENTA REGRESIVA -->
         <section class="mensaje-seccion">
@@ -94,11 +126,11 @@
 
         </section>
 
+
         <!-- SECCIÓN 3: EVENTOS -->
         <section>
             <div class="eventos-contenedor">
 
-                <!-- MARCO DECORATIVO -->
                 <img src="IMG/Marco.png" class="marco-eventos" alt="">
 
                 <!-- CEREMONIA RELIGIOSA -->
@@ -154,6 +186,7 @@
             </div>
         </section>
 
+
         <!-- SECCIÓN 4: REGALOS -->
         <section>
             <div class="regalos">
@@ -168,6 +201,7 @@
 
             </div>
         </section>
+
 
         <!-- SECCIÓN 5: CONFIRMACIÓN -->
         <section class="confirmacion">
@@ -198,78 +232,125 @@
 
     </main>
 
-    <!-- BOTÓN DE MÚSICA -->
-<button class="boton-musica"
-        id="botonMusica"
-        aria-label="Reproducir música">
-    ♫
-</button>
 
-<!-- REPRODUCTOR DE AUDIO -->
-<audio id="musica" loop preload="auto">
-    <source src="IMG/cancion.mp3" type="audio/mpeg">
-</audio>
+    <!-- =================================
+         BOTÓN DE MÚSICA
+    ================================== -->
 
-<script>
+    <button class="boton-musica"
+            id="botonMusica"
+            aria-label="Reproducir música">
+        ♫
+    </button>
 
-// =================================
-// REPRODUCTOR DE MÚSICA
-// =================================
 
-const botonMusica = document.getElementById("botonMusica");
-const musica = document.getElementById("musica");
+    <!-- REPRODUCTOR DE AUDIO -->
+    <audio id="musica" loop preload="auto">
+        <source src="IMG/cancion.mp3" type="audio/mpeg">
+    </audio>
 
-botonMusica.addEventListener("click", async () => {
-    if (musica.paused) {
-        try {
-            await musica.play();
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script>
+
+    // ELEMENTOS
+    const bienvenida = document.getElementById("bienvenida");
+    const abrirInvitacion = document.getElementById("abrirInvitacion");
+    const botonMusica = document.getElementById("botonMusica");
+    const musica = document.getElementById("musica");
+
+
+    // ABRIR INVITACIÓN E INICIAR MÚSICA
+
+    abrirInvitacion.addEventListener("click", () => {
+
+        // Iniciar música al presionar el botón
+        musica.play().then(() => {
+
             botonMusica.innerHTML = "Ⅱ";
             botonMusica.setAttribute("aria-label", "Pausar música");
-        } catch (error) {
-            console.error("Error al reproducir música:", error);
+
+        }).catch((error) => {
+
+            console.error("No se pudo iniciar la música:", error);
+
+        });
+
+        // Desvanecer pantalla de bienvenida
+        bienvenida.classList.add("salir");
+
+    });
+
+
+    // BOTÓN PARA PAUSAR Y REANUDAR MÚSICA
+
+    botonMusica.addEventListener("click", async () => {
+
+        if (musica.paused) {
+
+            try {
+
+                await musica.play();
+
+                botonMusica.innerHTML = "Ⅱ";
+                botonMusica.setAttribute("aria-label", "Pausar música");
+
+            } catch (error) {
+
+                console.error("Error al reproducir música:", error);
+
+            }
+
+        } else {
+
+            musica.pause();
+
+            botonMusica.innerHTML = "♫";
+            botonMusica.setAttribute("aria-label", "Reproducir música");
+
         }
-    } else {
-        musica.pause();
-        botonMusica.innerHTML = "♫";
-        botonMusica.setAttribute("aria-label", "Reproducir música");
+
+    });
+
+
+    // CONTADOR REGRESIVO
+
+    const fechaEvento = new Date("2027-01-09T16:00:00-06:00").getTime();
+
+    function actualizarContador() {
+
+        const ahora = Date.now();
+        const diferencia = fechaEvento - ahora;
+
+        if (diferencia <= 0) {
+
+            document.getElementById("dias").textContent = "00";
+            document.getElementById("horas").textContent = "00";
+            document.getElementById("minutos").textContent = "00";
+            document.getElementById("segundos").textContent = "00";
+
+            return;
+        }
+
+        const dias = Math.floor(diferencia / 86400000);
+        const horas = Math.floor((diferencia % 86400000) / 3600000);
+        const minutos = Math.floor((diferencia % 3600000) / 60000);
+        const segundos = Math.floor((diferencia % 60000) / 1000);
+
+        document.getElementById("dias").textContent = String(dias).padStart(2, "0");
+        document.getElementById("horas").textContent = String(horas).padStart(2, "0");
+        document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
+        document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
+
     }
-});
 
+    actualizarContador();
+    setInterval(actualizarContador, 1000);
 
-// =================================
-// CONTADOR REGRESIVO
-// =================================
-
-const fechaEvento = new Date("2027-01-09T16:00:00-06:00").getTime();
-
-function actualizarContador() {
-
-    const ahora = Date.now();
-    const diferencia = fechaEvento - ahora;
-
-    if (diferencia <= 0) {
-        document.getElementById("dias").textContent = "00";
-        document.getElementById("horas").textContent = "00";
-        document.getElementById("minutos").textContent = "00";
-        document.getElementById("segundos").textContent = "00";
-        return;
-    }
-
-    const dias = Math.floor(diferencia / 86400000);
-    const horas = Math.floor((diferencia % 86400000) / 3600000);
-    const minutos = Math.floor((diferencia % 3600000) / 60000);
-    const segundos = Math.floor((diferencia % 60000) / 1000);
-
-    document.getElementById("dias").textContent = String(dias).padStart(2, "0");
-    document.getElementById("horas").textContent = String(horas).padStart(2, "0");
-    document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
-    document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
-}
-
-actualizarContador();
-setInterval(actualizarContador, 1000);
-
-</script>
+    </script>
 
 </body>
 </html>
