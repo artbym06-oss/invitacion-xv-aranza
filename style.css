@@ -567,10 +567,12 @@ body {
 }
 
 
+
 /* =====================================================
-   13. ANIMACIONES DE TEXTOS AL DESPLAZARSE
+   13. ANIMACIONES DE TEXTOS Y ELEMENTOS
 ===================================================== */
 
+/* ANIMACIÓN GENERAL */
 .reveal-texto {
     opacity: 0;
     transform: translateY(25px);
@@ -584,21 +586,26 @@ body {
     transform: translateY(0);
 }
 
-/* Aparición progresiva */
-.reveal-texto:nth-child(2) {
-    transition-delay: 0.15s;
+/* GRUPO DE TÍTULO, NOMBRE Y FECHA */
+.reveal-portada {
+    opacity: 0;
+    transform: translateY(-25px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
 }
 
-.reveal-texto:nth-child(3) {
-    transition-delay: 0.3s;
+.reveal-portada.visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
-/* Accesibilidad */
+/* MOVIMIENTO REDUCIDO */
 @media (prefers-reduced-motion: reduce) {
-    .reveal-texto {
+    .reveal-texto,
+    .reveal-portada {
         opacity: 1;
         transform: none;
         transition: none;
     }
 }
-
