@@ -169,6 +169,7 @@ body {
 
 .familia {
     margin-top: 55px;
+    margin-bottom: 55px;
     text-align: center;
 }
 
@@ -194,7 +195,6 @@ body {
     margin-top: 42px;
     margin-bottom: 42px;
 }
-
 
 /* =====================================================
    5. EVENTOS
