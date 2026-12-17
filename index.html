@@ -350,6 +350,56 @@
     actualizarContador();
     setInterval(actualizarContador, 1000);
 
+        
+/* =====================================================
+   13. ANIMACIONES DE TEXTOS AL DESPLAZARSE
+===================================================== */
+
+const textosAnimados = document.querySelectorAll(`
+    .portada .subtitulo,
+    .portada .fecha,
+    .portada .titulo-faltan,
+    .contador-item,
+    .familia .titulo-seccion,
+    .familia .nombres,
+    .evento h2,
+    .evento .nombre-lugar,
+    .evento .direccion,
+    .evento .hora,
+    .evento .boton-ubicacion,
+    .regalos p,
+    .confirmacion h2,
+    .confirmacion p,
+    .confirmacion .boton-whatsapp
+`);
+
+textosAnimados.forEach((texto) => {
+    texto.classList.add("reveal-texto");
+});
+
+const observadorTextos = new IntersectionObserver(
+    (entradas, observador) => {
+        entradas.forEach((entrada) => {
+            if (entrada.isIntersecting) {
+                entrada.target.classList.add("visible");
+                observador.unobserve(entrada.target);
+            }
+        });
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+// Activar las animaciones al abrir la invitación
+abrirInvitacion.addEventListener("click", () => {
+    setTimeout(() => {
+        textosAnimados.forEach((texto) => {
+            observadorTextos.observe(texto);
+        });
+    }, 300);
+});
+        
     </script>
 
 </body>
