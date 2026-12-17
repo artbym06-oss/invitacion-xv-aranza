@@ -517,6 +517,7 @@ body {
     aspect-ratio: 9 / 16;
 }
 
+
 /* IMAGEN DEL SOBRE */
 
 .imagen-sobre {
@@ -526,7 +527,23 @@ body {
     height: 100%;
 
     object-fit: fill;
+
+    animation: zoomSobre 2s ease-in-out infinite;
+    transform-origin: center;
 }
+
+/* ANIMACIÓN DE ZOOM */
+
+@keyframes zoomSobre {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
 
 /* BOTÓN ABRIR INVITACIÓN */
 
