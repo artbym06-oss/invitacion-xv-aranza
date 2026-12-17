@@ -564,5 +564,41 @@ body {
         padding: 11px 22px;
         font-size: 9px;
     }
-
 }
+
+
+/* =====================================================
+   13. ANIMACIONES DE TEXTOS AL DESPLAZARSE
+===================================================== */
+
+.reveal-texto {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.reveal-texto.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Aparición progresiva */
+.reveal-texto:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+.reveal-texto:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .reveal-texto {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
