@@ -522,14 +522,9 @@ body {
 
 .imagen-sobre {
     display: block;
-
     width: 100%;
     height: 100%;
-
     object-fit: fill;
-
-    animation: zoomSobre 2s ease-in-out infinite;
-    transform-origin: center;
 }
 
 /* ANIMACIÓN DE ZOOM */
@@ -549,18 +544,14 @@ body {
 
 .boton-abrir {
     position: absolute;
-
     top: 82%;
     left: 50%;
     transform: translateX(-50%);
 
     padding: 13px 28px;
-
     border: 1px solid #d29d20;
     border-radius: 30px;
-
     background: rgba(7, 29, 69, 0.85);
-
     color: #f5e7c1;
 
     font-family: 'Montserrat', sans-serif;
@@ -570,6 +561,18 @@ body {
 
     white-space: nowrap;
     cursor: pointer;
+
+    animation: zoomBoton 1.8s ease-in-out infinite;
+}
+
+@keyframes zoomBoton {
+    0%, 100% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.08;
+    }
 }
 
 /* PANTALLAS PEQUEÑAS */
