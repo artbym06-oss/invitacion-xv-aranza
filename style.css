@@ -473,6 +473,7 @@ body {
     }
 }
 
+
 /* =====================================================
    11. PANTALLA DE BIENVENIDA
 ===================================================== */
@@ -487,14 +488,13 @@ body {
     justify-content: center;
 
     background: #07172d;
+    overflow: hidden;
 
     opacity: 1;
     visibility: visible;
 
     transition: opacity 1.2s ease, visibility 0s;
 }
-
-/* DESVANECIMIENTO */
 
 .bienvenida.salir {
     opacity: 0;
@@ -506,48 +506,40 @@ body {
         visibility 0s linear 1.2s;
 }
 
-/* CONTENEDOR DE LA IMAGEN */
+/* IMAGEN */
 
 .bienvenida-contenido {
     position: relative;
-
-    width: min(100vw, 56.25vh);
-    height: min(100vh, 177.78vw);
-
-    aspect-ratio: 9 / 16;
+    width: 100%;
+    height: 100%;
 }
-
-/* IMAGEN DEL SOBRE */
 
 .imagen-sobre {
     display: block;
-
     width: 100%;
     height: 100%;
-
-    object-fit: fill;
+    object-fit: cover;
+    object-position: center;
 }
 
-/* BOTÓN ABRIR INVITACIÓN */
+/* BOTÓN */
 
 .boton-abrir {
     position: absolute;
-
-    top: 82%;
+    top: 78%;
     left: 50%;
     transform: translateX(-50%);
 
-    padding: 13px 28px;
+    padding: 16px 38px;
 
     border: 1px solid #d29d20;
-    border-radius: 30px;
+    border-radius: 40px;
 
-    background: rgba(7, 29, 69, 0.85);
-
+    background: rgba(7, 29, 69, 0.88);
     color: #f5e7c1;
 
     font-family: 'Montserrat', sans-serif;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 2px;
 
@@ -555,13 +547,14 @@ body {
     cursor: pointer;
 }
 
-/* PANTALLAS PEQUEÑAS */
+.boton-abrir:active {
+    background: #d29d20;
+    color: #071d45;
+}
 
 @media (max-width: 350px) {
-
     .boton-abrir {
-        padding: 11px 22px;
-        font-size: 9px;
+        padding: 14px 28px;
+        font-size: 10px;
     }
-
 }
